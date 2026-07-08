@@ -1,0 +1,3566 @@
+[
+  {
+    "name": "7132 Hotel 5S",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Vals",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Ponche",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Saint-Tropez",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "August",
+    "brand": "August & Hotel Julien (Group)",
+    "status": "Must have",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Capelongue",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Bonnieux",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cipriani Venice",
+    "brand": "Belmond (Brand)",
+    "status": "Nice to have",
+    "city": "Venice",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casas na Areia",
+    "brand": "Silent Living (Brand)",
+    "status": "Must have",
+    "city": "Comporta",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa No Tempo",
+    "brand": "Silent Living (Brand)",
+    "status": "Must have",
+    "city": "Arraiolos",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chateau de la Haute Borde",
+    "brand": "",
+    "status": "Must have",
+    "city": "Rilly s/Loire",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chateau Marmont",
+    "brand": "Balazs Properties",
+    "status": "Must have",
+    "city": "Los Angeles",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Château Royal",
+    "brand": "",
+    "status": "Must have",
+    "city": "Berlin",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chiltern Firehouse",
+    "brand": "Balazs Properties",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cobblers Cove",
+    "brand": "Saranta Associates",
+    "status": "Must have",
+    "city": "Speightstown",
+    "country": "Barbados",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Columns",
+    "brand": "",
+    "status": "Must have",
+    "city": "New Orleans",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cowley Manor Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Cowley",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Crillon le Brave",
+    "brand": "Maisons Pariente (Brand)",
+    "status": "Must have",
+    "city": "Crillon-le-Brave",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Eleven Deplar Farm",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "Olafsfjorour",
+    "country": "Iceland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "El Fenn",
+    "brand": "",
+    "status": "Must have",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Epi Baie De Pampelonne",
+    "brand": "",
+    "status": "Must have",
+    "city": "Ramatuelle",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Estelle Manor",
+    "brand": "Gleneagles (Hotels/Brand)",
+    "status": "Must have",
+    "city": "Oxfordshire",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Gleneagles Hotel",
+    "brand": "Gleneagles (Hotels/Brand)",
+    "status": "Must have",
+    "city": "Perthshire",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "GoldenEye",
+    "brand": "Island Outpost",
+    "status": "Must have",
+    "city": "Jamaica",
+    "country": "Jamaica",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hacienda San Antonio",
+    "brand": "Hacienda San Antonio & Cuixmala (Group)",
+    "status": "Must have",
+    "city": "Colima",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hameau de mon Père",
+    "brand": "",
+    "status": "Must have",
+    "city": "Manigod",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Caruso",
+    "brand": "Belmond (Brand)",
+    "status": "Nice to have",
+    "city": "Ravello",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel du Cap Eden Roc Antibes",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "Antibes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Huus Gstaad",
+    "brand": "",
+    "status": "Must have",
+    "city": "Saanen",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Roches Rouges",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Saint-Raphael",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Killiehuntly Farmhouse",
+    "brand": "Wildland",
+    "status": "Must have",
+    "city": "Kingussie",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Kisawa Sanctuary",
+    "brand": "",
+    "status": "Must have",
+    "city": "Benguerra Island Inhambane",
+    "country": "Mozambique",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Manufacture Royale",
+    "brand": "",
+    "status": "Must have",
+    "city": "Lectoure",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Mirande",
+    "brand": "",
+    "status": "Must have",
+    "city": "Avignon",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Posta Vecchia",
+    "brand": "Pellicano Hotels (Brand)",
+    "status": "Must have",
+    "city": "Ladispoli",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Barn",
+    "brand": "",
+    "status": "Must have",
+    "city": "Bonnelles",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sublime Comporta",
+    "brand": "Sublime",
+    "status": "Must have",
+    "city": "Grandola",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Gordes, La Bastide",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Gordes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Saint-Tropez, Château de la Messardière",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Saint-Tropez",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Courchevel",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Courchevel",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Val D'Isère",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Val d'Isere",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Lily of the Valley",
+    "brand": "",
+    "status": "Must have",
+    "city": "LA CROIX-VALMER",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Lundies House",
+    "brand": "Wildland",
+    "status": "Must have",
+    "city": "Lairg",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maison Brummell Majorelle",
+    "brand": "Brummell Project",
+    "status": "Nice to have",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Mamula Island",
+    "brand": "Banyan Tree Group",
+    "status": "Must have",
+    "city": "Boka Bay",
+    "country": "Montenegro",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Menorca Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Alaior",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Mezzatorre",
+    "brand": "Pellicano Hotels (Brand)",
+    "status": "Must have",
+    "city": "",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Misincu",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Cagnano Cap Corse",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Mona",
+    "brand": "House of Shila",
+    "status": "Must have",
+    "city": "Athens",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Montesol Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Ibiza",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Nostalgia Seoul - Nostalgia Blue Jae",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Seoul",
+    "country": "South Korea",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Numo Ierapetra Beach Resort",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Ierapetra",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & Only Gorilla?s Nest",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Ruhengeri",
+    "country": "Rwanda",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & Only Kea Island",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Kea Island",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & Only Nyungwe House",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Nyungwe Forest Reserve",
+    "country": "Rwanda",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ottmanngut",
+    "brand": "",
+    "status": "Must have",
+    "city": "Meran",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Pa.te.os Melides",
+    "brand": "",
+    "status": "Must have",
+    "city": "Melides",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Parco Dei Sesi",
+    "brand": "",
+    "status": "Must have",
+    "city": "Pantelleria",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Park Vitznau",
+    "brand": "",
+    "status": "Must have",
+    "city": "Vitznau",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Refuge de la Traye",
+    "brand": "",
+    "status": "Must have",
+    "city": "Meribel Les Allues",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Refuge de Solaise",
+    "brand": "Paris Society",
+    "status": "Must have",
+    "city": "Val d'Isere",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Regina Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Biarritz",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Santa Clara 1728",
+    "brand": "Silent Living (Brand)",
+    "status": "Must have",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sao Lourenço do Barrocal",
+    "brand": "",
+    "status": "Must have",
+    "city": "Reguengos Monsaraz",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Shila",
+    "brand": "House of Shila",
+    "status": "Must have",
+    "city": "Athens",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Singita Lebombo Lodge",
+    "brand": "Singita",
+    "status": "Must have",
+    "city": "Mpumalanga",
+    "country": "South Africa",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Son Blanc Menorca",
+    "brand": "",
+    "status": "Must have",
+    "city": "Menorca",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sussuro",
+    "brand": "",
+    "status": "Must have",
+    "city": "Nhamabue",
+    "country": "Mozambique",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Surfrider Malibu",
+    "brand": "Casetta Group",
+    "status": "Must have",
+    "city": "Los Angeles",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Verina Astra",
+    "brand": "",
+    "status": "Must have",
+    "city": "Sifnos",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Vermelho",
+    "brand": "Marugal",
+    "status": "Must have",
+    "city": "Melides",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Arnica",
+    "brand": "Alto Hotel Group",
+    "status": "Must have",
+    "city": "South Tyrol",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Paintrock Canyon Ranch",
+    "brand": "Ranchlands",
+    "status": "Must have",
+    "city": "Hyattville",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Plaza Athénée",
+    "brand": "Dorchester Collection (Brand)",
+    "status": "Must have",
+    "city": "PARIS",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Château Voltaire",
+    "brand": "",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hôtel Dame des Arts",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Galopina",
+    "brand": "",
+    "status": "Must have",
+    "city": "Seye",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Il Pellicano",
+    "brand": "Pellicano Hotels (Brand)",
+    "status": "Must have",
+    "city": "Porto Ercole GR",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Janeiro",
+    "brand": "",
+    "status": "Must have",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Folie Barbizon",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Barbizon",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Voie Lactée",
+    "brand": "",
+    "status": "Must have",
+    "city": "Bagneres-de-Bigorre",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Sirenuse",
+    "brand": "",
+    "status": "Must have",
+    "city": "Positano",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Manna",
+    "brand": "",
+    "status": "Must have",
+    "city": "Arcadia",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Quinta Da Comporta",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Carvalhal",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Quinta da Corte",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Douro",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sextantio Matera - Le Grotte Della Civita",
+    "brand": "Sextantio",
+    "status": "Must have",
+    "city": "Matera",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Son Vell",
+    "brand": "Vestige Collection",
+    "status": "Must have",
+    "city": "Menorca",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Splendido Mare",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Genoa",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Rooster",
+    "brand": "",
+    "status": "Must have",
+    "city": "Antiparos",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "IZZA",
+    "brand": "",
+    "status": "Must have",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Lost Lindenberg",
+    "brand": "Lindenberg Hospitality",
+    "status": "Must have",
+    "city": "Bali",
+    "country": "Indonesia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Largo",
+    "brand": "",
+    "status": "Must have",
+    "city": "Porto",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Rebello",
+    "brand": "Bomporto Hotels (Brand)",
+    "status": "Must have",
+    "city": "Vila Nova de Gaia",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Thyme",
+    "brand": "",
+    "status": "Must have",
+    "city": "Southrop",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Wilmina",
+    "brand": "",
+    "status": "Must have",
+    "city": "Berlin",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Margate House",
+    "brand": "",
+    "status": "Must have",
+    "city": "Margate",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Broadwick Soho",
+    "brand": "",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Sources de Caudalie",
+    "brand": "Les Sources",
+    "status": "Must have",
+    "city": "Martillac",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Reserve Geneva",
+    "brand": "Michel Reybier Hospitality",
+    "status": "Must have",
+    "city": "Bellevue",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Bristol Paris",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "PARIS",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Meurice",
+    "brand": "Dorchester Collection (Brand)",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel de Crillon",
+    "brand": "Rosewood Hotels & Resorts",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Equinox New York",
+    "brand": "Equinox Hotels",
+    "status": "Nice to have",
+    "city": "New York",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Badrutt's Palace",
+    "brand": "",
+    "status": "Must have",
+    "city": "Saint- Moritz",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Parkhotel Mondschein",
+    "brand": "Alto Hotel Group",
+    "status": "Nice to have",
+    "city": "Bolzano",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa na Terra",
+    "brand": "Silent Living (Brand)",
+    "status": "Must have",
+    "city": "Monsaraz",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Six Senses Crans Montana",
+    "brand": "Six Senses Hotels (Brand)",
+    "status": "Must have",
+    "city": "Crans-Montana",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Six Senses Con Dao",
+    "brand": "Six Senses Hotels (Brand)",
+    "status": "Nice to have",
+    "city": "Vung Tau",
+    "country": "Vietnam",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel du Couvent",
+    "brand": "",
+    "status": "Must have",
+    "city": "Nice",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Capella Bangkok",
+    "brand": "Capella Hotels (Brand)",
+    "status": "Nice to have",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Henrietta Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Nice to have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Il Palazzo Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Venice",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Experimental Chalet Verbier",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Val de Bagnes",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Libertine Lindenberg",
+    "brand": "Lindenberg Hospitality",
+    "status": "Nice to have",
+    "city": "Frankfurt am Main",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Saint-Tropez, Pan Deï Palais",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Saint-Tropez",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "PAN Treetop Cabins",
+    "brand": "",
+    "status": "Must have",
+    "city": "Gjesasen",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Fjaerland Fjordstove",
+    "brand": "",
+    "status": "Must have",
+    "city": "Fjaerland",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Stokkoya",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Stokkoy",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "29.2 Aurland",
+    "brand": "",
+    "status": "Must have",
+    "city": "Aurland",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Gundari Resort",
+    "brand": "",
+    "status": "Must have",
+    "city": "Folegandros",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "G-Rough",
+    "brand": "Design Hotel Hotels",
+    "status": "Must have",
+    "city": "Rome",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Palazzo Daniele",
+    "brand": "Design Hotel Hotels",
+    "status": "Must have",
+    "city": "Gagliano del Capo",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Monsieur George",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Hana",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Garage Biarritz",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Biarritz",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cap d'Antibes Beach Hotel",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Antibes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Monsieur Aristide",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Pigalle Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Boulevards Experimental",
+    "brand": "Experimental Group (Brand)",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Iconic Alpilles ? L'Étoile des Baux",
+    "brand": "Iconic House (Brand)",
+    "status": "Must have",
+    "city": "Les Baux-de-Provence",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Iconic Courchevel ? Le 1550",
+    "brand": "Iconic House (Brand)",
+    "status": "Must have",
+    "city": "Courchevel",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Iconic Hossegor ? Les Bords du Lac",
+    "brand": "Iconic House (Brand)",
+    "status": "Must have",
+    "city": "Soorts-Hossegor",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Iconic Luberon ? Les Hauts de Gordes",
+    "brand": "Iconic House (Brand)",
+    "status": "Must have",
+    "city": "Gordes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Iconic Cap Ferrret ? Le Coeur du Ferret",
+    "brand": "Iconic House (Brand)",
+    "status": "Must have",
+    "city": "Cap Ferret",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Fitz Roy",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Nice to have",
+    "city": "Val Thorens",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "ELEVEN SOPRIS HOUSE",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "Crested Butte",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "ELEVEN RIO PALENA LODGE",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "",
+    "country": "Chile",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Moulin de Lourmarin",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Lourmarin",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "L'Alpaga",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Megeve",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Grand Hotel Belvédère",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Lauterbrunnen",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Petunia",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Cala Carbo",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Val Thorens",
+    "brand": "Groupe Beaumier (Brand)",
+    "status": "Must have",
+    "city": "Val Thorens",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Maison d'Estournel",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Saint-Estephe",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Crans Ambassador",
+    "brand": "Michel Reybier Hospitality",
+    "status": "Must have",
+    "city": "Crans-Montana",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Upper House Hong Kong",
+    "brand": "The House Collective",
+    "status": "Nice to have",
+    "city": "Hong Kong",
+    "country": "China",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Upper House Chengdu",
+    "brand": "The House Collective",
+    "status": "Nice to have",
+    "city": "Chengdu",
+    "country": "China",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Upper House Shanghai",
+    "brand": "The House Collective",
+    "status": "Nice to have",
+    "city": "Shanghai",
+    "country": "China",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Esencia",
+    "brand": "The Set Collection",
+    "status": "Must have",
+    "city": "Tulum",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "L'Oscar",
+    "brand": "Michel Reybier Hospitality",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Coucou",
+    "brand": "Maisons Pariente (Brand)",
+    "status": "Must have",
+    "city": "Meribel",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Fantaisie",
+    "brand": "Leitmotiv Group",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Palma",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "Capri",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Treville",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Positano",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Abbaye des vaux de Cernay",
+    "brand": "Paris Society",
+    "status": "Must have",
+    "city": "PARIS",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Royal Champagne",
+    "brand": "",
+    "status": "Must have",
+    "city": "Champillon",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chetzeron",
+    "brand": "",
+    "status": "Must have",
+    "city": "Crans-Montana",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Dolder Grand",
+    "brand": "",
+    "status": "Must have",
+    "city": "Zurich",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Chedi Andermatt",
+    "brand": "GMH Hotels",
+    "status": "Nice to have",
+    "city": "Andermatt",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "CERVO Mountain Resort",
+    "brand": "",
+    "status": "Must have",
+    "city": "Zermatt",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Gstaad Palace",
+    "brand": "",
+    "status": "Must have",
+    "city": "Saanen",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "White Exclusive Suites and Villas",
+    "brand": "Singular Properties",
+    "status": "Nice to have",
+    "city": "Ponta Delgada",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Strawberry Hill Jamaica",
+    "brand": "Island Outpost",
+    "status": "Must have",
+    "city": "St. Andrew",
+    "country": "Jamaica",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Cotton House, Mustique",
+    "brand": "",
+    "status": "Must have",
+    "city": "Saint-Vincent-et-les Grenadines",
+    "country": "Mustique Island",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Marqi",
+    "brand": "",
+    "status": "Must have",
+    "city": "Colares",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Greenwich Hotel",
+    "brand": "",
+    "status": "Must have",
+    "city": "New York (NY)",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Eden",
+    "brand": "Dorchester Collection (Brand)",
+    "status": "Nice to have",
+    "city": "Roma",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Standard Miami",
+    "brand": "Standard Hotels (Brand)",
+    "status": "Must have",
+    "city": "Miami",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Vineta Hotel",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "Palm Beach",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Woodward",
+    "brand": "Auberge Collection",
+    "status": "Must have",
+    "city": "Geneve",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Palacio Tangara",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "Sao Paulo, SP",
+    "country": "Brazil",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Lanesborough",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Jumby Bay Island",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Must have",
+    "city": "Antigua",
+    "country": "Antilles",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chateau Saint Martin & Spa",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Nice to have",
+    "city": "Vence",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Brenners Park Hotel & Spa",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Nice to have",
+    "city": "Baden-Baden",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "L'Apogee Courchevel",
+    "brand": "Oetker Collection (Brand)",
+    "status": "Nice to have",
+    "city": "Courchevel",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "MAANA KIYOMIZU",
+    "brand": "Maana Homes",
+    "status": "Must have",
+    "city": "Higashiyama Ward",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "MAANA KAMO",
+    "brand": "Maana Homes",
+    "status": "Must have",
+    "city": "Higashiyama Ward",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "MAANA KYOTO",
+    "brand": "Maana Homes",
+    "status": "Must have",
+    "city": "Kyoto Shimogyo Ward",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Eleven Scarp Ridge Lodge",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "Crested Butte",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Dolli",
+    "brand": "",
+    "status": "Must have",
+    "city": "Athens",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "ELEVEN BAHAMA HOUSE",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Nice to have",
+    "city": "Dunmore Town",
+    "country": "Bahamas",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "ELEVEN CHALET HIBOU",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Nice to have",
+    "city": "Sainte-Foy-Tarentaise",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Scribner's Lodge",
+    "brand": "Escape Hospitality",
+    "status": "Must have",
+    "city": "Hunter",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sublime Lisboa",
+    "brand": "Sublime",
+    "status": "Nice to have",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cabanas No Rio",
+    "brand": "Silent Living (Brand)",
+    "status": "Must have",
+    "city": "Comporta",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Vintage Lisbon",
+    "brand": "Bomporto Hotels (Brand)",
+    "status": "Nice to have",
+    "city": "Lisbon",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Blizzard",
+    "brand": "Le Blizzard & La Mourra (Group)",
+    "status": "Must have",
+    "city": "Val d'Isere",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & Only The Palm",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & Only Aesthesis",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Glifada",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "One & only Mandarina",
+    "brand": "One & Only (Brand)",
+    "status": "Nice to have",
+    "city": "Monteón / Riviera Nayarit",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "El Encanto Santa Barbara",
+    "brand": "Belmond (Brand)",
+    "status": "Nice to have",
+    "city": "Santa Barbara",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Copacabana Palace",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Rio de Janeiro",
+    "country": "Brazil",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa San Michele",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Florence",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Residencia",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Deia",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Manoir aux Quat' Saisons",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Oxford",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ergon Beach House Nikiti",
+    "brand": "Ergon Houses",
+    "status": "Must have",
+    "city": "Halkidiki",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa Bonay",
+    "brand": "",
+    "status": "Must have",
+    "city": "Barcelona",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Lilou",
+    "brand": "",
+    "status": "Must have",
+    "city": "Hyeres",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Bionda Begur",
+    "brand": "",
+    "status": "Must have",
+    "city": "Begur",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Marbella Club Hotel",
+    "brand": "",
+    "status": "Must have",
+    "city": "Marbella",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Kalesma Mykonos",
+    "brand": "",
+    "status": "Must have",
+    "city": "Mykonos",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Place Firenze",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Florence",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Julien",
+    "brand": "August & Hotel Julien (Group)",
+    "status": "Nice to have",
+    "city": "Antwerp",
+    "country": "Belgium",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa Cody",
+    "brand": "Casetta Group",
+    "status": "Must have",
+    "city": "Palm Springs",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Round Hill Hotel & Villas",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Montego Bay",
+    "country": "Jamaica",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Gleneagles Townhouse",
+    "brand": "Gleneagles (Hotels/Brand)",
+    "status": "Must have",
+    "city": "Edinburgh",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Mercer",
+    "brand": "",
+    "status": "Must have",
+    "city": "New York",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Ludlow",
+    "brand": "",
+    "status": "Must have",
+    "city": "New York",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa Monti",
+    "brand": "Leitmotiv Group",
+    "status": "Must have",
+    "city": "Roma",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Monteverdi",
+    "brand": "",
+    "status": "Must have",
+    "city": "Castiglioncello del Trinoro",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cap Rocat",
+    "brand": "Marugal",
+    "status": "Must have",
+    "city": "Calla Blava",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Dunas de Formentera",
+    "brand": "Marugal",
+    "status": "Nice to have",
+    "city": "Formentera",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hirschen",
+    "brand": "",
+    "status": "Must have",
+    "city": "Schwarzenberg",
+    "country": "Austria",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Bains Gardians",
+    "brand": "Les Bains (Brand)",
+    "status": "Must have",
+    "city": "Saintes-Maries-de-la-Mer",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Parilio",
+    "brand": "",
+    "status": "Must have",
+    "city": "Naousa",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Suites Cinabre",
+    "brand": "",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hôtel de la Plage",
+    "brand": "",
+    "status": "Must have",
+    "city": "Lege-Cap-Ferret",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Chateau d'Eau",
+    "brand": "Touriste",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Palazzo Roma",
+    "brand": "Shedir Collection",
+    "status": "Nice to have",
+    "city": "Roma",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "1477 Reichhalter",
+    "brand": "Alto Hotel Group",
+    "status": "Nice to have",
+    "city": "Lana",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Seehotel Ambach",
+    "brand": "",
+    "status": "Must have",
+    "city": "Caldaro sulla strada del Vino",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Pearl Hotel",
+    "brand": "Casetta Group",
+    "status": "Must have",
+    "city": "San Diego",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ranch Motel",
+    "brand": "",
+    "status": "Must have",
+    "city": "San Antonio",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Drei Berge",
+    "brand": "",
+    "status": "Must have",
+    "city": "Murren",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Hotel Bellevue",
+    "brand": "",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Whitby",
+    "brand": "Firmdale Hotels",
+    "status": "Nice to have",
+    "city": "New York",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa G. Firenze",
+    "brand": "",
+    "status": "Must have",
+    "city": "Florence",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Dalen Hotel",
+    "brand": "Nowegian Hospitality Group",
+    "status": "Must have",
+    "city": "Dalen",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Hotel Son Net",
+    "brand": "Cortesin Hotels",
+    "status": "Must have",
+    "city": "Puigpunyent",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotelito at Musa",
+    "brand": "Stay At Musa (Brand)",
+    "status": "Nice to have",
+    "city": "Zihuatanejo",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Riad Jardin Secret",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Sources de Cheverny",
+    "brand": "Les Sources",
+    "status": "Must have",
+    "city": "Cheverny",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Château de Versailles, Le Grand Contrôle",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Versailles",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maisons de Bricourt ? Gites Marins",
+    "brand": "Maisons de Bricourt",
+    "status": "Nice to have",
+    "city": "Cancale",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maisons de Bricourt ? Petit Hotel Les Rimains",
+    "brand": "Maisons de Bricourt",
+    "status": "Must have",
+    "city": "Cancale",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maisons de Bricourt ? Chateau Richeux",
+    "brand": "Maisons de Bricourt",
+    "status": "Must have",
+    "city": "Saint-Méloir-des-Ondes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cuixmala",
+    "brand": "Hacienda San Antonio & Cuixmala (Group)",
+    "status": "Must have",
+    "city": "Manzanillo",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Todos Santos Boutique Hotel",
+    "brand": "",
+    "status": "Must have",
+    "city": "Todos Santos",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Papaya Playa Project",
+    "brand": "Papaya Playa Group",
+    "status": "Must have",
+    "city": "Tulum",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Kleiner Lowe",
+    "brand": "",
+    "status": "Must have",
+    "city": "Bregenz",
+    "country": "Austria",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Coeur de Megève",
+    "brand": "Leitmotiv Group",
+    "status": "Nice to have",
+    "city": "Megève",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Schwarzschmied",
+    "brand": "Alto Hotel Group",
+    "status": "Nice to have",
+    "city": "Lana",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Mourra",
+    "brand": "Le Blizzard & La Mourra (Group)",
+    "status": "Nice to have",
+    "city": "Val-d'Isère",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maison Villeroy",
+    "brand": "",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Portella Palma",
+    "brand": "",
+    "status": "Must have",
+    "city": "Palma",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "LDV at The Maidstone",
+    "brand": "",
+    "status": "Must have",
+    "city": "East Hampton",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Splendido",
+    "brand": "Belmond (Brand)",
+    "status": "Must have",
+    "city": "Portofino",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Faro Punta Imperatore",
+    "brand": "Floatel GmbH",
+    "status": "Nice to have",
+    "city": "Ischia",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Petit Ermitage",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "West Hollywood",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Hotel Les Trois Rois",
+    "brand": "",
+    "status": "Must have",
+    "city": "Basel",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Torralbenc",
+    "brand": "Marugal",
+    "status": "Nice to have",
+    "city": "Alaior Menorca",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Marina Riviera",
+    "brand": "Casetta Group",
+    "status": "Nice to have",
+    "city": "Big Bear Lake",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Castello Di Vicarello",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Poggi del Sasso",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Billnas Gard",
+    "brand": "",
+    "status": "Must have",
+    "city": "Billnäs",
+    "country": "Finland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Islas Secas",
+    "brand": "",
+    "status": "Must have",
+    "city": "Islas Secas",
+    "country": "Panama",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Es Raco D'arta",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Artà",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Willa",
+    "brand": "Casetta Group",
+    "status": "Must have",
+    "city": "Taos",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Present",
+    "brand": "",
+    "status": "Must have",
+    "city": "Arles",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Casa Mediterraneo",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Kastellorizo",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chenot Palace Weggis",
+    "brand": "Chenot Hotels",
+    "status": "Nice to have",
+    "city": "Weggis",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Coqui Coqui Merida L'Epicerie",
+    "brand": "Coqui Coqui Residences & Spa",
+    "status": "Must have",
+    "city": "Mérida",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Coqui Coqui Coba Papolchac",
+    "brand": "Coqui Coqui Residences & Spa",
+    "status": "Must have",
+    "city": "Cozumel",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Experimental Chalet Val d'Isère",
+    "brand": "Experimental Group (Brand)",
+    "status": "Must have",
+    "city": "Val-d'Isère",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hôtel Bellevigne",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Chambolle-Musigny",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Scorpios Bodrum",
+    "brand": "Scorpios Global",
+    "status": "Nice to have",
+    "city": "Bodrum",
+    "country": "Turkiye",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Palazzo Talia",
+    "brand": "",
+    "status": "Must have",
+    "city": "Roma",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "De Durgerdam",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Brecon",
+    "brand": "",
+    "status": "Must have",
+    "city": "Adelboden",
+    "country": "Switzerland",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Sundal",
+    "brand": "",
+    "status": "Must have",
+    "city": "",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Château Louise de la Vallière",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Reugny",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "A/S Boutique Residence",
+    "brand": "",
+    "status": "Must have",
+    "city": "La Havana",
+    "country": "Cuba",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Moulin Moulin",
+    "brand": "",
+    "status": "Must have",
+    "city": "Dannes",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hospedaria de Pensão Agricola",
+    "brand": "",
+    "status": "Must have",
+    "city": "Tavira",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Fogo Island Inn",
+    "brand": "",
+    "status": "Must have",
+    "city": "Fogo Island",
+    "country": "Canada",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Rakudo An",
+    "brand": "",
+    "status": "Must have",
+    "city": "Tonami",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "HOSHINOYA Fuji",
+    "brand": "Hoshino Resorts",
+    "status": "Must have",
+    "city": "Minamitsuru District Fujikawaguchiko",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Al Moudira",
+    "brand": "",
+    "status": "Must have",
+    "city": "Luxor",
+    "country": "Egypt",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Les Bains Paris",
+    "brand": "Les Bains (Brand)",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "ASABA Ryokan",
+    "brand": "",
+    "status": "Must have",
+    "city": "",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ergon Bakehouse Athens",
+    "brand": "Ergon Houses",
+    "status": "Nice to have",
+    "city": "Athina",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Pensao Agricola",
+    "brand": "Hospedaria de Pensão Agricola",
+    "status": "Nice to have",
+    "city": "Cabanas Beach",
+    "country": "Portugal",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Palazzo Petrvs",
+    "brand": "",
+    "status": "Must have",
+    "city": "Orvieto",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Casa Real",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Alto Jahuel",
+    "country": "Chile",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Faro de Cudillero",
+    "brand": "Floatel GmbH",
+    "status": "Nice to have",
+    "city": "Cudillero",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Faro de Punta Cumplida",
+    "brand": "Floatel GmbH",
+    "status": "Nice to have",
+    "city": "Barlovento",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hoshinoya Bali",
+    "brand": "Hoshino Resorts",
+    "status": "Must have",
+    "city": "Bali",
+    "country": "Indonesia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Awasi Patagonia",
+    "brand": "Awasi Hotels",
+    "status": "Must have",
+    "city": "Magallanes y la Antártica Chilena",
+    "country": "Chile",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cirqa",
+    "brand": "Andean Travel",
+    "status": "Must have",
+    "city": "Arequipa Metropolitana",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maison Salix",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Vallabrègues",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Lancha",
+    "brand": "The Family Coppola Hideaways",
+    "status": "Must have",
+    "city": "El Remate",
+    "country": "Guatemala",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "At Sloane",
+    "brand": "Costes (Brand)",
+    "status": "Must have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Family Coppola - Turtle Inn",
+    "brand": "The Family Coppola Hideaways",
+    "status": "Nice to have",
+    "city": "Placencia",
+    "country": "Belize",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Family Coppola - Blancaneaux Lodges",
+    "brand": "The Family Coppola Hideaways",
+    "status": "Nice to have",
+    "city": "Blancaneaux",
+    "country": "Belize",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hoshinoya Tokyo",
+    "brand": "Hoshino Resorts",
+    "status": "Must have",
+    "city": "Chiyoda City",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "HOSHINOYA Okinawa",
+    "brand": "Hoshino Resorts",
+    "status": "Nice to have",
+    "city": "Nakagami District Yomitan",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hoshinoya Kyoto",
+    "brand": "Hoshino Resorts",
+    "status": "Must have",
+    "city": "Kyoto Nishikyo Ward",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "HOSHINOYA Guguan",
+    "brand": "Hoshino Resorts",
+    "status": "Nice to have",
+    "city": "Taichung City",
+    "country": "Taiwan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "HOSHINOYA Taketomi Island",
+    "brand": "Hoshino Resorts",
+    "status": "Nice to have",
+    "city": "Okinawa",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Solo Palacio",
+    "brand": "",
+    "status": "Must have",
+    "city": "LLanuces",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Puqio",
+    "brand": "Andean Travel",
+    "status": "Must have",
+    "city": "Yanque",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Eleven Chalet Pelerin",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "Sainte-Foy-Tarentaise",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Atemporal",
+    "brand": "Andean Travel",
+    "status": "Nice to have",
+    "city": "Lima",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Maison Bleue",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Red Sea Governorate",
+    "country": "Egypt",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Mas Re.Source",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Montclus",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Fausto",
+    "brand": "Andean Travel",
+    "status": "Nice to have",
+    "city": "Miraflores",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel The Monica",
+    "brand": "",
+    "status": "Must have",
+    "city": "Ærøskøbing",
+    "country": "Denmark",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ergon House Athens",
+    "brand": "Ergon Houses",
+    "status": "Must have",
+    "city": "Athens",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hostellerie de Levernois",
+    "brand": "Levernois et Sabine (Group)",
+    "status": "Nice to have",
+    "city": "Levernois",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chateau Sainte Sabine",
+    "brand": "Levernois et Sabine (Group)",
+    "status": "Nice to have",
+    "city": "Sainte-Sabine",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "1280 Krone",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Geisingen",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Rosewood Schloss Fuschl",
+    "brand": "Rosewood Hotels & Resorts",
+    "status": "Nice to have",
+    "city": "Vorderelsenwang",
+    "country": "Austria",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Post Ranch Inn",
+    "brand": "",
+    "status": "Must have",
+    "city": "Big Sur",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Clarisse",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Saint-Martin-de-Ré",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Singita Ebony Lodge",
+    "brand": "Singita",
+    "status": "Nice to have",
+    "city": "Hazyview",
+    "country": "South Africa",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel De Toiras",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Saint-Martin-de-Ré",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Singita Sweni Lodge",
+    "brand": "Singita",
+    "status": "Nice to have",
+    "city": "Mpumalanga",
+    "country": "South Africa",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Titilaka",
+    "brand": "Andean Travel",
+    "status": "Must have",
+    "city": "",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Sextantio Santo Stefano di Sessanio ? Albergo Diffuso",
+    "brand": "Sextantio",
+    "status": "Must have",
+    "city": "Santo Stefano di Sessanio",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Lopud 1483",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Lopud",
+    "country": "Croatia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Playa Grande Beach Club",
+    "brand": "",
+    "status": "Must have",
+    "city": "",
+    "country": "Dominican Republic",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Secret Bay",
+    "brand": "",
+    "status": "Must have",
+    "city": "Portsmouth",
+    "country": "Dominica",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Marufukuro",
+    "brand": "PDS Hotels",
+    "status": "Must have",
+    "city": "Kyoto Nakagyo Ward",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Danai",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Halkidiki",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Grand Hotel de Cala Rossa",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Lecci",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Domaine Le Mouflon d'Or",
+    "brand": "Grand Hotel de Cala Rossa",
+    "status": "Must have",
+    "city": "Zonza",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Lofoten",
+    "brand": "",
+    "status": "Must have",
+    "city": "",
+    "country": "Norway",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Atlantis The Royal",
+    "brand": "Kerzner International",
+    "status": "Nice to have",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Corte Della Maestra",
+    "brand": "",
+    "status": "Must have",
+    "city": "Civita",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Maroc",
+    "brand": "",
+    "status": "Must have",
+    "city": "Essaouira",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Singita Lebombo",
+    "brand": "Singita",
+    "status": "Nice to have",
+    "city": "",
+    "country": "South Africa",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Bull Inn Totnes",
+    "brand": "",
+    "status": "Must have",
+    "city": "Totnes",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Riad Brummell Medina",
+    "brand": "Brummell Project",
+    "status": "Nice to have",
+    "city": "Marrakesh",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Nostos Serifos",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Livadi",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Rosewood Munich",
+    "brand": "Rosewood Hotels & Resorts",
+    "status": "Nice to have",
+    "city": "München",
+    "country": "Germany",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Bawah Reserve",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Kepulauan Riau",
+    "country": "Indonesia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Zetter Clerkenwell",
+    "brand": "The Zetter",
+    "status": "Nice to have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Zetter Marylebone",
+    "brand": "The Zetter",
+    "status": "Nice to have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Cheval Blanc, Seychelles",
+    "brand": "Cheval Blanc",
+    "status": "Nice to have",
+    "city": "Seychelles",
+    "country": "Seychelles",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "J.K. Place Capri",
+    "brand": "J.K. Place",
+    "status": "Nice to have",
+    "city": "Capri",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Rosewood Castiglion del Bosco",
+    "brand": "Rosewood Hotels & Resorts",
+    "status": "Nice to have",
+    "city": "Montalcino",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Riad Mena",
+    "brand": "",
+    "status": "Must have",
+    "city": "Marrakech",
+    "country": "Morocco",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Bullo River Station",
+    "brand": "",
+    "status": "Must have",
+    "city": "Baines",
+    "country": "Australia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Casa de los Naranjos",
+    "brand": "",
+    "status": "Must have",
+    "city": "Haría",
+    "country": "Spain",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Tikehau Fafarua Lodge Private Island",
+    "brand": "",
+    "status": "Must have",
+    "city": "",
+    "country": "French Polynesia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Ochiairo",
+    "brand": "PDS Hotels",
+    "status": "Nice to have",
+    "city": "Izu",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Aoyama Grand Hotel",
+    "brand": "PDS Hotels",
+    "status": "Nice to have",
+    "city": "Tokyo",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Bitter End Yacht Club",
+    "brand": "",
+    "status": "Must have",
+    "city": "Spanish Town",
+    "country": "British Virgin Islands",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Rosewood Vienna",
+    "brand": "Rosewood Hotels & Resorts",
+    "status": "Nice to have",
+    "city": "Vienna",
+    "country": "Austria",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Stockholm Stadshotell",
+    "brand": "",
+    "status": "Must have",
+    "city": "Stockholm",
+    "country": "Sweden",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Panache",
+    "brand": "Touriste",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Locanda Sospesa",
+    "brand": "",
+    "status": "Must have",
+    "city": "Pereta",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Albergo Diffuso Ca Spiga",
+    "brand": "",
+    "status": "Must have",
+    "city": "Laglio",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Vismaya Lake Heritage",
+    "brand": "",
+    "status": "Must have",
+    "city": "Kerala",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Villa Maia",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Lyon",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maison Souquet",
+    "brand": "Les Maisons Particulières",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Numo Mykonos",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Kalafati",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "A Mandria de Murtoli",
+    "brand": "Murtoli (Brand)",
+    "status": "Nice to have",
+    "city": "Sartène",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Relais Roncolo 1888",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Quattro Castella",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel de la Boetie",
+    "brand": "Touriste",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Collegio alla Querce",
+    "brand": "Auberge Collection",
+    "status": "Nice to have",
+    "city": "Florence",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Fowlescombe Farm",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Devon",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Le Saint Hubert",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Saint Saturnin lès Apt",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "RAAS Jodhpur",
+    "brand": "RAAS Hotels",
+    "status": "Nice to have",
+    "city": "Jodhpur",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Experimental Marais",
+    "brand": "Experimental Group (Brand)",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Experimental Roma",
+    "brand": "Experimental Group (Brand)",
+    "status": "Nice to have",
+    "city": "Roma",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "RAAS Devigarh",
+    "brand": "RAAS Hotels",
+    "status": "Nice to have",
+    "city": "Rajasthan",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "RAAS Chhatrasagar",
+    "brand": "RAAS Hotels",
+    "status": "Nice to have",
+    "city": "Rajasthan",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "RAAS Rajmahal Palace",
+    "brand": "RAAS Hotels",
+    "status": "Nice to have",
+    "city": "Jaipur",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Beauregard",
+    "brand": "Touriste",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Maison Proust",
+    "brand": "Les Maisons Particulières",
+    "status": "Nice to have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hotel Lucile",
+    "brand": "Casetta Group",
+    "status": "Nice to have",
+    "city": "Los Angeles",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hudson Hotel",
+    "brand": "Casetta Group",
+    "status": "Nice to have",
+    "city": "Hudson",
+    "country": "United States",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Tortuga Bay Hotel Puntacana",
+    "brand": "",
+    "status": "Must have",
+    "city": "Higuey",
+    "country": "Dominican Republic",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Newman Hotel",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "London",
+    "country": "United Kingdom",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "La Certosa Di Maggiano",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Siena",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Tsara Komba - Time + Tide",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "Nosy Komba",
+    "country": "Madagascar",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Mudhouse Marayoor",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Kerala",
+    "country": "India",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Nsolo",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "South Luangwa (other other)",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Chongwe (House, Suites, Tents)",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "Lower Zambezi",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Kakuli",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "South Luangwa (other)",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Chinzombo",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Luwi",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "South Luangwa (other other other)",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Time + Tide Mchenja",
+    "brand": "Time + Tide",
+    "status": "Nice to have",
+    "city": "South Luangwa",
+    "country": "Zambia",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Farm",
+    "brand": "Little Islands Hotels",
+    "status": "Must have",
+    "city": "Upper Bogue",
+    "country": "The Bahamas",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Hoshinoya Karuizawa",
+    "brand": "Hoshino Resorts",
+    "status": "Nice to have",
+    "city": "Kitasaku District Karuizawa",
+    "country": "Japan",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Awasi Atacama",
+    "brand": "Awasi Hotels",
+    "status": "Must have",
+    "city": "San Pedro de Atacama",
+    "country": "Chile",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Awasi Ignazu",
+    "brand": "Awasi Hotels",
+    "status": "Nice to have",
+    "city": "Misiones",
+    "country": "Argentina",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Art Village Tulum",
+    "brand": "Papaya Playa Group",
+    "status": "Must have",
+    "city": "Tulum",
+    "country": "Mexico",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Flockhill Lodge",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Lake Pearson",
+    "country": "New Zealand",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Kukutana",
+    "brand": "",
+    "status": "Must have",
+    "city": "Sevilla",
+    "country": "Espagne",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Airelles Venise",
+    "brand": "Airelles (Brand)",
+    "status": "Must have",
+    "city": "Venice",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Bus Palladium",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Must have",
+    "city": "Paris",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Chalet Saint Georges",
+    "brand": "Chapitre Six (Brand)",
+    "status": "Nice to have",
+    "city": "Megève",
+    "country": "France",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Tinajani",
+    "brand": "Andean Travel",
+    "status": "Must have",
+    "city": "Tinajani",
+    "country": "Peru",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Terre di Sacra",
+    "brand": "",
+    "status": "Nice to have",
+    "city": "Chiarone Scalo",
+    "country": "Italy",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "The Roc Club",
+    "brand": "Grecotel (Brand)",
+    "status": "Nice to have",
+    "city": "Vouliagmeni",
+    "country": "Greece",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Awasi Santa Catarina",
+    "brand": "Awasi Hotels",
+    "status": "Must have",
+    "city": "Governador Celso Ramos",
+    "country": "Brazil",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Awasi Mendoza",
+    "brand": "Awasi Hotels",
+    "status": "Must have",
+    "city": "Luján de Cuyo",
+    "country": "Argentina",
+    "stage": "Signed account",
+    "type": "hotel"
+  },
+  {
+    "name": "Eleven Revelstoke Lodge",
+    "brand": "Eleven Experience (Brand)",
+    "status": "Must have",
+    "city": "Revelstoke",
+    "country": "Canada",
+    "stage": "Signed account",
+    "type": "hotel"
+  }
+]
